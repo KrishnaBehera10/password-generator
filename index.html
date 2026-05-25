@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="main.js" defer></script>
+</head>
+
+<body>
+    <main>
+
+
+        <form>
+            <h1>password generator</h1>
+            <div>
+                <input type="text" class="input">
+                <button class="copy-btn">copy</button>
+            </div>
+
+            <input type="number" class="length" placeholder="length of password" value="12" min="4" max="32">
+            <br>
+
+            <label for="uppercase">uppercase</label>
+            <input type="checkbox" id="uppercase">
+            <br>
+
+            <label for="lowercase">lowercase</label>
+            <input type="checkbox" id="lowercase">
+            <br>
+
+            <label for="number">number</label>
+            <input type="checkbox" id="number">
+            <br>
+
+            <label for="symbol">symbol</label>
+            <input type="checkbox" id="symbol">
+            <br>
+
+
+
+            <button type="submit" class="generator">generator password</button>
+        </form>
+    </main>
+</body>
+
+</html>
